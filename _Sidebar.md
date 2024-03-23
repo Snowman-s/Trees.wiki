@@ -1,6 +1,6 @@
 - チュートリアル
   1. [基本 (表示、四則演算、順次実行)](https://github.com/Snowman-s/trees/wiki/%E5%9F%BA%E6%9C%AC-(%E8%A1%A8%E7%A4%BA%E3%80%81%E5%9B%9B%E5%89%87%E6%BC%94%E7%AE%97%E3%80%81%E9%A0%86%E6%AC%A1%E5%AE%9F%E8%A1%8C))
-  1. 変数
+  1. [変数](https://github.com/Snowman-s/trees/wiki/%E5%A4%89%E6%95%B0)
   1. 分岐・繰り返し
   1. プロシージャ宣言
 - アドバンスド
