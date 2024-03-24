@@ -4,7 +4,7 @@
   1. [分岐・繰り返し](https://github.com/Snowman-s/trees/wiki/%E5%88%86%E5%B2%90%E3%83%BB%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97)
   1. [プロシージャ宣言](https://github.com/Snowman-s/trees/wiki/%E3%83%97%E3%83%AD%E3%82%B7%E3%83%BC%E3%82%B8%E3%83%A3%E5%AE%A3%E8%A8%80)
 - アドバンスド
-  1. リスト
+  1. [リスト](https://github.com/Snowman-s/trees/wiki/%E3%83%AA%E3%82%B9%E3%83%88)
   1. 詳しい実行原理
   1. スコープ、エクスポート
   1. ブロッククォート
