@@ -2,7 +2,7 @@
   1. [基本 (表示、四則演算、順次実行)](https://github.com/Snowman-s/trees/wiki/%E5%9F%BA%E6%9C%AC-(%E8%A1%A8%E7%A4%BA%E3%80%81%E5%9B%9B%E5%89%87%E6%BC%94%E7%AE%97%E3%80%81%E9%A0%86%E6%AC%A1%E5%AE%9F%E8%A1%8C))
   1. [変数](https://github.com/Snowman-s/trees/wiki/%E5%A4%89%E6%95%B0)
   1. [分岐・繰り返し](https://github.com/Snowman-s/trees/wiki/%E5%88%86%E5%B2%90%E3%83%BB%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97)
-  1. プロシージャ宣言
+  1. [プロシージャ宣言](https://github.com/Snowman-s/trees/wiki/%E3%83%97%E3%83%AD%E3%82%B7%E3%83%BC%E3%82%B8%E3%83%A3%E5%AE%A3%E8%A8%80)
 - アドバンスド
   1. 詳しい実行原理
   1. リスト
