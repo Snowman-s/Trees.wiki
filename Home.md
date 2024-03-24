@@ -1,3 +1,7 @@
-Trees は 複雑な解析規則から解放された (free from analysis) 言語です！
+Trees は、ブロックプログラミング言語で、以下の特徴を備えています！
+
+- 分かりやすい (easy to understand)
+- 読みやすい (readable)
+- 曖昧性がない (clear)
 
 チュートリアルはサイドバーからどうぞ
