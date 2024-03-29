@@ -6,7 +6,7 @@
 - アドバンスド
   1. [リスト](https://github.com/Snowman-s/trees/wiki/%E3%83%AA%E3%82%B9%E3%83%88)
   1. [スコープ、エクスポート](https://github.com/Snowman-s/Trees/wiki/%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97%E3%80%81%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88)
-  1. ブロッククォート
+  1. [ブロッククォート](https://github.com/Snowman-s/Trees/wiki/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%AF%E3%82%A9%E3%83%BC%E3%83%88)
   1. コマンド
   1. ファイル分割
 - その他仕様
