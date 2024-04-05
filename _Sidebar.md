@@ -7,8 +7,7 @@
   1. [リスト](https://github.com/Snowman-s/trees/wiki/%E3%83%AA%E3%82%B9%E3%83%88)
   1. [スコープ、エクスポート](https://github.com/Snowman-s/Trees/wiki/%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97%E3%80%81%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88)
   1. [ブロッククォート](https://github.com/Snowman-s/Trees/wiki/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%AF%E3%82%A9%E3%83%BC%E3%83%88)
-  1. コマンド
-  1. ファイル分割
+  1. [ファイル分割](https://github.com/Snowman-s/Trees/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%88%86%E5%89%B2)
 - その他仕様
   1. [定義済みプロシージャ一覧](https://github.com/Snowman-s/trees/wiki/%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%83%97%E3%83%AD%E3%82%B7%E3%83%BC%E3%82%B8%E3%83%A3%E4%B8%80%E8%A6%A7)
   1. [破壊的変更](https://github.com/Snowman-s/Trees/wiki/%E7%A0%B4%E5%A3%8A%E7%9A%84%E5%A4%89%E6%9B%B4)
