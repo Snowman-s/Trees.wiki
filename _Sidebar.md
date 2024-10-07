@@ -11,3 +11,5 @@
 - その他仕様
   1. [定義済みプロシージャ一覧](https://github.com/Snowman-s/trees/wiki/%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%83%97%E3%83%AD%E3%82%B7%E3%83%BC%E3%82%B8%E3%83%A3%E4%B8%80%E8%A6%A7)
   1. [破壊的変更](https://github.com/Snowman-s/Trees/wiki/%E7%A0%B4%E5%A3%8A%E7%9A%84%E5%A4%89%E6%9B%B4)
+- コマンドについて
+  1. [コマンド仕様](https://github.com/Snowman-s/Trees/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%BB%95%E6%A7%98)
